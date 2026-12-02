@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Section 4D: Active vs. Passive Voice - Complete English Grammar Mastery</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .lesson-header { background-color: #0f172a; color: #ffffff; padding: 60px 0; text-align: center; border-bottom: 5px solid #d4af37; }
+        .lesson-header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .lesson-header p { font-size: 1.2rem; color: #cbd5e1; }
+        .content-container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        .sub-menu { background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 25px; margin-bottom: 40px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .sub-menu h3 { color: #0f172a; margin-bottom: 15px; font-size: 1.2rem; border-bottom: 2px solid #d4af37; padding-bottom: 10px; display: inline-block; }
+        .sub-menu ul { list-style-type: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+        .sub-menu li a { display: block; text-decoration: none; color: #334155; padding: 10px 15px; background-color: #f8fafc; border-radius: 6px; border-left: 4px solid #0f172a; transition: all 0.2s ease; font-weight: 600; }
+        .sub-menu li a:hover { background-color: #0f172a; color: #ffffff; border-left-color: #d4af37; transform: translateX(5px); }
+        .topic-block { background: #ffffff; border-radius: 8px; padding: 30px; margin-bottom: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid #0f172a; scroll-margin-top: 20px; }
+        .topic-block h2 { color: #0f172a; font-size: 1.8rem; margin-bottom: 20px; border-bottom: 2px solid #d4af37; padding-bottom: 10px; }
+        .topic-block h3 { color: #334155; font-size: 1.3rem; margin-top: 20px; margin-bottom: 10px; }
+        .topic-block ul { margin-left: 20px; margin-bottom: 15px; }
+        .topic-block li { margin-bottom: 10px; }
+        .example-box { background-color: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; margin-top: 15px; }
+        .usage-box { background-color: #fffbeb; border-left: 4px solid #d4af37; padding: 15px; margin-top: 15px; }
+        .back-btn { display: inline-block; margin-top: 20px; padding: 10px 20px; background-color: #0f172a; color: white; text-decoration: none; border-radius: 5px; font-weight: 600; }
+        .back-btn:hover { background-color: #d4af37; color: #0f172a; }
+        
+        /* Table styling */
+        .order-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .order-table th, .order-table td { border: 1px solid #e2e8f0; padding: 12px; text-align: left; }
+        .order-table th { background-color: #0f172a; color: white; }
+        .order-table tr:nth-child(even) { background-color: #f8fafc; }
+
+        /* --- VISUAL DIAGRAM STYLING --- */
+        .voice-diagram {
+            background-color: #f8fafc;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 30px 20px;
+            margin: 30px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .voice-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+        .voice-box {
+            padding: 15px 20px;
+            border-radius: 8px;
+            color: white;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-align: center;
+            min-width: 130px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .box-subject { background-color: #0f172a; } /* Navy Blue */
+        .box-verb { background-color: #d97706; } /* Gold/Orange */
+        .box-object { background-color: #0d9488; } /* Teal */
+        .box-agent { background-color: #64748b; } /* Slate Gray */
+        
+        .arrow-container {
+            display: flex;
+            justify-content: space-around;
+            padding: 15px 0;
+            margin: 10px 0;
+            border-top: 2px dashed #cbd5e1;
+            border-bottom: 2px dashed #cbd5e1;
+        }
+        .arrow-step {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #475569;
+            font-weight: 600;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 150px;
+        }
+        .arrow-step .icon {
+            font-size: 1.8rem;
+            color: #0f172a;
+            margin: 5px 0;
+            line-height: 1;
+        }
+        .diagram-label {
+            text-align: center;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #0f172a;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+        
+        @media (max-width: 600px) {
+            .voice-box { min-width: 100px; font-size: 0.9rem; padding: 10px; }
+            .arrow-container { flex-direction: column; gap: 15px; align-items: center; }
+            .arrow-step { flex-direction: row; gap: 10px; max-width: 100%; }
+            .arrow-step .icon { font-size: 1.2rem; margin: 0; }
+        }
+    </style>
+</head>
+<body>
+    <header class="lesson-header">
+        <div class="container">
+            <h1>Section 4: Action Variations</h1>
+            <p>Part D: Active vs. Passive Voice</p>
+        </div>
+    </header>
+    <main class="content-container">
+        <nav class="sub-menu">
+            <h3>Jump to Sub-Section:</h3>
+            <ul>
+                <li><a href="#intro">Active vs. Passive</a></li>
+                <li><a href="#how">1. How to Form the Passive</a></li>
+                <li><a href="#when">2. When to Use the Passive</a></li>
+                <li><a href="#tenses">3. Passive Across All Tenses</a></li>
+            </ul>
+        </nav>
+
+        <section class="topic-block" id="intro">
+            <h2>Active vs. Passive Voice</h2>
+            <p><strong>Definition:</strong> "Voice" refers to the relationship between the subject and the verb. In the <strong>Active Voice</strong>, the subject performs the action. In the <strong>Passive Voice</strong>, the subject receives the action.</p>
+            <div class="example-box">
+                <strong>Comparison:</strong>
+                <ul>
+                    <li><strong>Active:</strong> "The chef (subject) cooked (verb) the meal (object)." (Focus is on the chef).</li>
+                    <li><strong>Passive:</strong> "The meal (subject) was cooked (verb) by the chef (agent)." (Focus is on the meal).</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="topic-block" id="how">
+            <h2>1. How to Form the Passive (Visual Guide)</h2>
+            <p>To form the passive voice, the object and the subject swap places, and the verb changes its form. Look at the diagram below to see exactly how the transformation works.</p>
+            
+            <!-- VISUAL DIAGRAM -->
+            <div class="voice-diagram">
+                <div class="diagram-label">Active Voice</div>
+                <div class="voice-row">
+                    <div class="voice-box box-subject">The chef<br><span style="font-size:0.8rem; font-weight:400;">(Subject)</span></div>
+                    <div style="font-size: 1.5rem; color: #94a3b8;">&rarr;</div>
+                    <div class="voice-box box-verb">cooked<br><span style="font-size:0.8rem; font-weight:400;">(Verb)</span></div>
+                    <div style="font-size: 1.5rem; color: #94a3b8;">&rarr;</div>
+                    <div class="voice-box box-object">the meal<br><span style="font-size:0.8rem; font-weight:400;">(Object)</span></div>
+                </div>
+
+                <div class="arrow-container">
+                    <div class="arrow-step">
+                        <span class="icon">⬇</span>
+                        Moves to the end<br>(Add "by")
+                    </div>
+                    <div class="arrow-step">
+                        <span class="icon">⚙️</span>
+                        Changes form<br>(Add "be" + V3)
+                    </div>
+                    <div class="arrow-step">
+                        <span class="icon">⬆</span>
+                        Moves to the front<br>(Becomes Subject)
+                    </div>
+                </div>
+
+                <div class="diagram-label">Passive Voice</div>
+                <div class="voice-row">
+                    <div class="voice-box box-object">The meal<br><span style="font-size:0.8rem; font-weight:400;">(New Subject)</span></div>
+                    <div style="font-size: 1.5rem; color: #94a3b8;">&rarr;</div>
+                    <div class="voice-box box-verb">was cooked<br><span style="font-size:0.8rem; font-weight:400;">(be + Past Participle)</span></div>
+                    <div style="font-size: 1.5rem; color: #94a3b8;">&rarr;</div>
+                    <div class="voice-box box-agent">by the chef<br><span style="font-size:0.8rem; font-weight:400;">(Agent)</span></div>
+                </div>
+            </div>
+
+            <div class="usage-box">
+                <strong>The Universal Formula:</strong>
+                <p><strong>New Subject + "To Be" (conjugated) + Past Participle (V3) + (by + Agent)</strong></p>
+                <ul>
+                    <li><strong>Step 1:</strong> Move the object to the front.</li>
+                    <li><strong>Step 2:</strong> Add the correct form of "to be" (am, is, are, was, were, been, being) based on the original tense.</li>
+                    <li><strong>Step 3:</strong> Change the main verb to its Past Participle (V3).</li>
+                    <li><strong>Step 4:</strong> (Optional) Add "by [original subject]" at the end if the doer is important.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="topic-block" id="when">
+            <h2>2. When to Use the Passive</h2>
+            <p>English prefers the active voice for clarity, but the passive is essential in specific situations.</p>
+            <div class="usage-box">
+                <strong>When and How to Use:</strong>
+                <ul>
+                    <li><strong>The actor is unknown:</strong> "My wallet <strong>was stolen</strong>." (I don't know who did it).</li>
+                    <li><strong>The actor is obvious or unimportant:</strong> "The trash <strong>is collected</strong> every Tuesday." (Obviously by garbage collectors).</li>
+                    <li><strong>To emphasize the object/receiver:</strong> "The President <strong>was elected</strong> by millions of people." (Focus is on the President).</li>
+                    <li><strong>In scientific or formal writing:</strong> "The chemical <strong>was heated</strong> to 100 degrees." (Objective tone).</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="topic-block" id="tenses">
+            <h2>3. Passive Across All Tenses</h2>
+            <p>The only thing that changes in the passive voice is the verb "to be". The main verb is ALWAYS the past participle.</p>
+            <div style="overflow-x: auto;">
+                <table class="order-table">
+                    <thead>
+                        <tr>
+                            <th>Tense</th>
+                            <th>Active Voice</th>
+                            <th>Passive Voice (To Be + V3)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Present Simple</td><td>They make cars.</td><td>Cars <strong>are made</strong>.</td></tr>
+                        <tr><td>Present Continuous</td><td>They are making cars.</td><td>Cars <strong>are being made</strong>.</td></tr>
+                        <tr><td>Present Perfect</td><td>They have made cars.</td><td>Cars <strong>have been made</strong>.</td></tr>
+                        <tr><td>Past Simple</td><td>They made cars.</td><td>Cars <strong>were made</strong>.</td></tr>
+                        <tr><td>Past Continuous</td><td>They were making cars.</td><td>Cars <strong>were being made</strong>.</td></tr>
+                        <tr><td>Past Perfect</td><td>They had made cars.</td><td>Cars <strong>had been made</strong>.</td></tr>
+                        <tr><td>Future Simple</td><td>They will make cars.</td><td>Cars <strong>will be made</strong>.</td></tr>
+                        <tr><td>Future Perfect</td><td>They will have made cars.</td><td>Cars <strong>will have been made</strong>.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="section4.html" class="back-btn">&larr; Back to Section 4 Menu</a>
+        </div>
+    </main>
+    <footer><p>&copy; 2026 General English Academy. All rights reserved.</p></footer>
+</body>
+</html>

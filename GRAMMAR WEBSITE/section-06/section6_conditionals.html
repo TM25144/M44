@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Section 6A: Conditionals - Complete English Grammar Mastery</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .lesson-header { background-color: #0f172a; color: #ffffff; padding: 60px 0; text-align: center; border-bottom: 5px solid #d4af37; }
+        .lesson-header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .lesson-header p { font-size: 1.2rem; color: #cbd5e1; }
+        .content-container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        .sub-menu { background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 25px; margin-bottom: 40px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .sub-menu h3 { color: #0f172a; margin-bottom: 15px; font-size: 1.2rem; border-bottom: 2px solid #d4af37; padding-bottom: 10px; display: inline-block; }
+        .sub-menu ul { list-style-type: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+        .sub-menu li a { display: block; text-decoration: none; color: #334155; padding: 10px 15px; background-color: #f8fafc; border-radius: 6px; border-left: 4px solid #0f172a; transition: all 0.2s ease; font-weight: 600; }
+        .sub-menu li a:hover { background-color: #0f172a; color: #ffffff; border-left-color: #d4af37; transform: translateX(5px); }
+        .topic-block { background: #ffffff; border-radius: 8px; padding: 30px; margin-bottom: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid #0f172a; scroll-margin-top: 20px; }
+        .topic-block h2 { color: #0f172a; font-size: 1.8rem; margin-bottom: 20px; border-bottom: 2px solid #d4af37; padding-bottom: 10px; }
+        .topic-block h3 { color: #334155; font-size: 1.3rem; margin-top: 20px; margin-bottom: 10px; }
+        .topic-block ul { margin-left: 20px; margin-bottom: 15px; }
+        .topic-block li { margin-bottom: 10px; }
+        .example-box { background-color: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; margin-top: 15px; }
+        .usage-box { background-color: #fffbeb; border-left: 4px solid #d4af37; padding: 15px; margin-top: 15px; }
+        .rule-alert { background-color: #fef2f2; border-left: 4px solid #dc2626; padding: 15px; margin-top: 15px; }
+        .back-btn { display: inline-block; margin-top: 20px; padding: 10px 20px; background-color: #0f172a; color: white; text-decoration: none; border-radius: 5px; font-weight: 600; }
+        .back-btn:hover { background-color: #d4af37; color: #0f172a; }
+        
+        /* Timeline Diagram CSS */
+        .timeline-diagram { background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 12px; padding: 25px; margin: 25px 0; position: relative; }
+        .timeline-line { height: 4px; background: #cbd5e1; width: 100%; position: relative; margin: 40px 0 20px; }
+        .timeline-now { position: absolute; left: 50%; top: -10px; width: 4px; height: 24px; background: #dc2626; }
+        .timeline-now span { position: absolute; top: -25px; left: -15px; font-weight: 700; color: #dc2626; font-size: 0.9rem; }
+        .timeline-point { position: absolute; top: -35px; transform: translateX(-50%); text-align: center; font-size: 0.85rem; font-weight: 600; color: #0f172a; background: #fff; padding: 5px 10px; border-radius: 4px; border: 1px solid #e2e8f0; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .point-past { left: 20%; }
+        .point-future { left: 80%; }
+        .timeline-arrow { position: absolute; top: -15px; height: 2px; background: #0d9488; }
+        .arrow-past-to-present { left: 20%; width: 30%; }
+    </style>
+</head>
+<body>
+    <header class="lesson-header">
+        <div class="container"><h1>Section 6: Complex Connections</h1><p>Part A: Conditionals</p></div>
+    </header>
+    <main class="content-container">
+        <nav class="sub-menu">
+            <h3>Jump to Sub-Section:</h3>
+            <ul>
+                <li><a href="#intro">The Concept of Conditionals</a></li>
+                <li><a href="#zero">1. Zero Conditional</a></li>
+                <li><a href="#first">2. First Conditional</a></li>
+                <li><a href="#second">3. Second Conditional</a></li>
+                <li><a href="#third">4. Third Conditional</a></li>
+                <li><a href="#mixed">5. Mixed Conditionals</a></li>
+                <li><a href="#advanced">6. Advanced Alternatives</a></li>
+            </ul>
+        </nav>
+
+        <section class="topic-block" id="intro">
+            <h2>The Concept of Conditionals</h2>
+            <p><strong>Definition:</strong> Conditionals (often called "If-clauses") describe the result of something that might happen (in the present or future) or might have happened but didn't (in the past). They consist of two parts: the <strong>condition clause</strong> (the "if" part) and the <strong>main clause</strong> (the result).</p>
+            <div class="usage-box">
+                <strong>The Punctuation Rule:</strong>
+                <ul>
+                    <li>If the "If-clause" comes <strong>first</strong>, use a <strong>comma</strong>. (<em>"<strong>If it rains,</strong> I will stay home."</em>)</li>
+                    <li>If the main clause comes <strong>first</strong>, use <strong>NO comma</strong>. (<em>"I will stay home <strong>if it rains</strong>."</em>)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="topic-block" id="zero">
+            <h2>1. Zero Conditional (General Truths)</h2>
+            <p><strong>Use:</strong> For facts, general truths, scientific facts, and habits that are always true. There is no "uncertainty" here; the result is 100% guaranteed.</p>
+            <div class="usage-box">
+                <strong>Formula:</strong> <em>If + Present Simple, Present Simple</em>
+                <ul>
+                    <li>"<strong>If you heat</strong> ice, it <strong>melts</strong>." (Scientific fact)</li>
+                    <li>"<strong>If I drink</strong> coffee late at night, I <strong>don't sleep</strong>." (Personal habit/truth)</li>
+                </ul>
+                <p><em>Note: You can replace "If" with "When" without changing the meaning.</em></p>
+            </div>
+        </section>
+
+        <section class="topic-block" id="first">
+            <h2>2. First Conditional (Real Future Possibilities)</h2>
+            <p><strong>Use:</strong> For specific situations in the future that are real, possible, or likely to happen. It is used for promises, warnings, and negotiations.</p>
+            <div class="usage-box">
+                <strong>Formula:</strong> <em>If + Present Simple, Will + Base Verb</em>
+                <ul>
+                    <li>"<strong>If it rains</strong> tomorrow, I <strong>will take</strong> an umbrella." (Specific future possibility)</li>
+                    <li>"<strong>If you finish</strong> your work, I <strong>will buy</strong> you dinner." (Promise/Negotiation)</li>
+                </ul>
+                <p><em>Note: You can use other modals like 'can', 'may', or 'might' instead of 'will' to change the certainty. ("If you study, you might pass.")</em></p>
+            </div>
+        </section>
+
+        <section class="topic-block" id="second">
+            <h2>3. Second Conditional (Unreal Present/Future)</h2>
+            <p><strong>Use:</strong> For hypothetical, imaginary, or impossible situations in the present or future. It is also used to give advice.</p>
+            <div class="usage-box">
+                <strong>Formula:</strong> <em>If + Past Simple, Would + Base Verb</em>
+                <ul>
+                    <li>"<strong>If I won</strong> the lottery, I <strong>would travel</strong> the world." (Imaginary future - I probably won't win).</li>
+                    <li>"<strong>If I were</strong> you, I <strong>would apologize</strong>." (Advice - I am not you, so it's impossible).</li>
+                </ul>
+            </div>
+            <div class="rule-alert">
+                <strong>⚠️ The "Was" vs. "Were" Rule:</strong>
+                <p>In formal English and on grammar tests, use <strong>"were"</strong> for ALL subjects (I, he, she, it) in the Second Conditional. <br><em>Correct: "If I <strong>were</strong> rich..." / "If she <strong>were</strong> here..."</em> <br>(Note: In casual spoken American English, people often say "was", but "were" is the grammatically correct standard).</p>
+            </div>
+        </section>
+
+        <section class="topic-block" id="third">
+            <h2>4. Third Conditional (Unreal Past)</h2>
+            <p><strong>Use:</strong> To talk about imaginary situations in the <strong>past</strong>. It is used to express regrets or to criticize past actions, because the situation is 100% impossible to change now.</p>
+            <div class="usage-box">
+                <strong>Formula:</strong> <em>If + Past Perfect, Would have + Past Participle (V3)</em>
+                <ul>
+                    <li>"<strong>If I had studied</strong> harder, I <strong>would have passed</strong> the test." (Regret: I didn't study, so I failed).</li>
+                    <li>"<strong>If she had taken</strong> the earlier train, she <strong>wouldn't have been</strong> late." (Criticism/Alternative past).</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="topic-block" id="mixed">
+            <h2>5. Mixed Conditionals</h2>
+            <p><strong>Use:</strong> When the time of the "if-clause" is different from the time of the "main clause". The most common mix is a <strong>Past Condition</strong> with a <strong>Present Result</strong>.</p>
+            
+            <!-- VISUAL DIAGRAM -->
+            <div class="timeline-diagram">
+                <div style="text-align:center; font-weight:700; color:#0f172a; margin-bottom:10px;">Mixed Conditional Timeline (Past Condition -> Present Result)</div>
+                <div class="timeline-line">
+                    <div class="timeline-now"><span>NOW</span></div>
+                    <div class="timeline-point point-past">Past Condition<br><em>(If I had taken the job)</em></div>
+                    <div class="timeline-point point-future">Present Result<br><em>(I would be rich now)</em></div>
+                    <div class="timeline-arrow arrow-past-to-present"></div>
+                </div>
+            </div>
+
+            <div class="usage-box">
+                <strong>Formula (Past -> Present):</strong> <em>If + Past Perfect, Would + Base Verb</em>
+                <ul>
+                    <li>"<strong>If I had taken</strong> that job in New York (past), I <strong>would be</strong> living there now (present)." </li>
+                    <li>"<strong>If she hadn't spent</strong> all her money yesterday, she <strong>would have</strong> some today."</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="topic-block" id="advanced">
+            <h2>6. Advanced Alternatives to "If"</h2>
+            <p>To sound more advanced and native-like, you can replace "if" with other conjunctions, or use <strong>Inversion</strong> (dropping "if" entirely).</p>
+            <div class="usage-box">
+                <strong>Alternative Conjunctions:</strong>
+                <ul>
+                    <li><strong>Unless (= If not):</strong> "I won't go <strong>unless</strong> you go." (NOT: "unless you don't go").</li>
+                    <li><strong>As long as / Provided that (= Only if):</strong> "You can borrow my car <strong>as long as</strong> you drive carefully."</li>
+                </ul>
+                <strong>Inversion (Formal/Literary):</strong>
+                <p>You can drop "if" by moving the auxiliary verb to the front. This is highly formal.</p>
+                <ul>
+                    <li><em>Second Conditional:</em> "<strong>Were I</strong> you, I would apologize." (Instead of "If I were you...")</li>
+                    <li><em>Third Conditional:</em> "<strong>Had I known</strong>, I would have helped." (Instead of "If I had known...")</li>
+                </ul>
+            </div>
+        </section>
+
+        <div style="text-align: center; margin-top: 40px;"><a href="section6.html" class="back-btn">&larr; Back to Section 6 Menu</a></div>
+    </main>
+    <footer><p>&copy; 2026 General English Academy. All rights reserved.</p></footer>
+</body>
+</html>

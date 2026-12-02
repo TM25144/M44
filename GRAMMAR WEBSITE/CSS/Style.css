@@ -1,0 +1,544 @@
+/* --- RESET & BASE STYLES (DARK THEME) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #e4e4e7; /* Light gray for body text */
+    background-color: #050508; /* Deep space black/purple */
+    background-image: radial-gradient(circle at 50% 0%, #1a103c 0%, #050508 60%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- HEADERS --- */
+.main-header, .lesson-header {
+    background: transparent;
+    color: #ffffff;
+    padding: 80px 0 60px;
+    text-align: center;
+    border-bottom: 1px solid #27272a;
+}
+
+.main-header h1, .lesson-header h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    color: #a1a1aa;
+    font-weight: 400;
+}
+
+/* --- INTRO TEXT --- */
+.intro-text {
+    text-align: center;
+    padding: 40px 0 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.intro-text h2 {
+    color: #ffffff;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.intro-text p {
+    font-size: 1.1rem;
+    color: #a1a1aa;
+}
+
+/* --- THE GRID --- */
+.section-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding-bottom: 80px;
+}
+
+/* --- CARDS (The BizLaunch Look) --- */
+.section-card {
+    background: #121217; /* Slightly lighter dark for cards */
+    border-radius: 16px;
+    padding: 30px;
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid #27272a;
+    transition: all 0.3s ease;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.section-card:hover {
+    transform: translateY(-5px);
+    border-color: #8b5cf6; /* Vibrant purple border on hover */
+    box-shadow: 0 10px 30px -10px rgba(139, 92, 246, 0.3); /* Purple glow */
+}
+
+.card-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #27272a;
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    line-height: 1;
+    transition: color 0.3s;
+}
+
+.section-card:hover .card-number {
+    color: #8b5cf6;
+}
+
+.section-card h3 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.section-card p {
+    color: #a1a1aa;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.card-link {
+    color: #8b5cf6;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* --- CONTENT BLOCKS (For the actual lessons) --- */
+.content-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.topic-block, .lesson-block, .noun-block {
+    background: #121217;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #27272a;
+    border-left: 4px solid #8b5cf6; /* Purple accent line */
+}
+
+.topic-block h2, .lesson-block h2, .noun-block h2 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #27272a;
+    padding-bottom: 15px;
+}
+
+.topic-block h3, .lesson-block h3, .noun-block h3 {
+    color: #d4d4d8;
+    font-size: 1.3rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.topic-block ul, .lesson-block ul, .noun-block ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+    color: #d4d4d8;
+}
+
+.topic-block li, .lesson-block li, .noun-block li {
+    margin-bottom: 10px;
+}
+
+/* --- SPECIAL BOXES (Usage, Examples, Alerts) --- */
+.usage-box, .marker-box {
+    background-color: #1a1a24;
+    border-left: 4px solid #a855f7; /* Brighter purple */
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+    color: #e4e4e7;
+}
+
+.example-box, .context-box, .exercise-box {
+    background-color: #0a0a0f;
+    border: 1px solid #27272a;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+    color: #d4d4d8;
+}
+
+.rule-alert {
+    background-color: rgba(220, 38, 38, 0.1);
+    border-left: 4px solid #ef4444;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+    color: #fca5a5;
+}
+
+.certainty-scale {
+    background-color: rgba(59, 130, 246, 0.1);
+    border-left: 4px solid #3b82f6;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+    color: #93c5fd;
+}
+
+/* --- TABLES --- */
+table, .order-table, .master-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #0a0a0f;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #1a1a24;
+    color: #ffffff;
+    padding: 15px;
+    text-align: left;
+    border-bottom: 2px solid #27272a;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #27272a;
+    color: #d4d4d8;
+}
+
+tr:nth-child(even) { background-color: #121217; }
+
+/* --- BUTTONS (The Pill Shape) --- */
+.back-btn, .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: linear-gradient(90deg, #8b5cf6, #d946ef); /* Purple to Pink gradient */
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 9999px; /* Makes it a perfect pill shape */
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+}
+
+.back-btn:hover, .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.6);
+    background: linear-gradient(90deg, #7c3aed, #c026d3);
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #52525b;
+    font-size: 0.9rem;
+    border-top: 1px solid #27272a;
+    margin-top: 60px;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .main-header h1, .lesson-header h1 { font-size: 2.2rem; }
+    .section-grid { grid-template-columns: 1fr; }
+}
+/* --- EMERGENCY READABILITY & DARK MODE OVERRIDE --- */
+/* This forces the dark theme onto all content blocks, overriding internal styles */
+
+.topic-block, .lesson-block, .noun-block, .sub-menu {
+    background-color: #121217 !important; /* Dark background */
+    border-color: #27272a !important;
+}
+
+/* Force Headings to be Bright White */
+.topic-block h2, .topic-block h3, 
+.lesson-block h2, .lesson-block h3, 
+.noun-block h2, .noun-block h3, 
+.sub-menu h3 {
+    color: #ffffff !important; 
+    border-color: #27272a !important;
+}
+
+/* Force Body Text to be Light Gray for High Contrast */
+.topic-block p, .topic-block li, 
+.lesson-block p, .lesson-block li, 
+.noun-block p, .noun-block li, 
+.sub-menu li a {
+    color: #e4e4e7 !important; /* Bright light gray */
+}
+
+/* Fix the Special Boxes (Examples, Usage, Alerts) */
+.example-box, .usage-box, .marker-box, .context-box, .exercise-box {
+    background-color: #1a1a24 !important; /* Slightly lighter dark */
+    border-color: #27272a !important;
+    color: #e4e4e7 !important;
+}
+
+/* Fix the Sub-Menu Buttons */
+.sub-menu li a {
+    background-color: #0a0a0f !important;
+    border-left-color: #8b5cf6 !important;
+}
+.sub-menu li a:hover {
+    background-color: #8b5cf6 !important;
+    color: #ffffff !important;
+}
+
+/* Fix Tables */
+th, td {
+    border-color: #27272a !important;
+    color: #e4e4e7 !important;
+}
+th {
+    background-color: #1a1a24 !important;
+    color: #ffffff !important;
+}
+/* --- COMPREHENSIVE DARK MODE & READABILITY SAFETY NET --- */
+
+/* 1. Fix the Rule Alert Box (The one in your screenshot) */
+.rule-alert {
+    background-color: rgba(220, 38, 38, 0.15) !important; /* Dark red/purple tint */
+    border-left: 4px solid #ef4444 !important; /* Bright red border */
+    color: #fca5a5 !important; /* Bright, readable light red text */
+}
+.rule-alert strong, .rule-alert b {
+    color: #ffffff !important; /* Make bold text inside alerts pure white */
+}
+
+/* 2. Fix the Certainty Scale Box (Blue box) */
+.certainty-scale {
+    background-color: rgba(59, 130, 246, 0.15) !important; /* Dark blue tint */
+    border-left: 4px solid #3b82f6 !important;
+    color: #93c5fd !important; /* Bright light blue text */
+}
+.certainty-scale strong, .certainty-scale b {
+    color: #ffffff !important;
+}
+
+/* 3. Ensure ALL bold text pops on dark backgrounds */
+strong, b {
+    color: #ffffff !important;
+    font-weight: 700;
+}
+
+/* 4. Fix standard links inside paragraphs and lists */
+p a, li a, span a {
+    color: #a78bfa !important; /* Light purple */
+    text-decoration: underline;
+    text-decoration-color: rgba(167, 139, 250, 0.3);
+}
+p a:hover, li a:hover {
+    color: #d8b4fe !important; /* Lighter purple on hover */
+}
+
+/* 5. Ensure all standard text is highly readable */
+p, li, ul, ol {
+    color: #e4e4e7 !important; /* Consistent bright light gray */
+}
+
+/* 6. Force Tables to be completely dark */
+table, .order-table, .master-table {
+    background-color: #0a0a0f !important;
+    border-color: #27272a !important;
+}
+td, th {
+    color: #e4e4e7 !important;
+    border-color: #27272a !important;
+}
+th {
+    background-color: #1a1a24 !important;
+    color: #ffffff !important;
+}
+
+/* 7. Protect the Gradient Buttons from the link overrides */
+.back-btn, .btn {
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+/* --- FIX ALTERNATING TABLE ROWS (ZEBRA STRIPING) --- */
+
+/* 1. Force ALL table rows to be dark, removing the white stripes */
+tr:nth-child(even), tr:nth-child(odd) {
+    background-color: #0a0a0f !important; /* Dark background for all rows */
+}
+
+/* 2. Add a subtle hover effect for better UX */
+tr:hover {
+    background-color: #1a1a24 !important; /* Slightly lighter dark on hover */
+}
+
+/* 3. Ensure text inside all table rows is bright and readable */
+td, th, .master-table td, .order-table td {
+    color: #e4e4e7 !important; /* Bright light gray for normal text */
+}
+
+/* 4. Ensure bold text in tables is pure white */
+td strong, td b, th strong, th b {
+    color: #ffffff !important;
+}
+
+/* 5. Fix the specific colored text inside the Master Formula Table */
+/* In the table, we used Orange for Auxiliaries and Blue for Verbs. 
+   Let's make those colors pop against the dark background! */
+.aux {
+    color: #fbbf24 !important; /* Bright amber/gold */
+    font-weight: 700;
+}
+.verb {
+    color: #60a5fa !important; /* Bright blue */
+    font-weight: 700;
+}
+/* Force cards to be clickable and sit on top of everything */
+.section-card {
+    z-index: 100 !important;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+}
+/* --- BEAUTIFY THE SUB-MENU (JUMP TO SECTION) --- */
+
+/* 1. Make the sub-menu container look like a sleek dark card */
+.sub-menu {
+    background-color: #121217 !important;
+    border: 1px solid #27272a !important;
+    border-radius: 16px !important;
+    padding: 30px !important;
+    margin-bottom: 40px !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5) !important;
+}
+
+/* 2. Style the "Jump to Sub-Section" heading */
+.sub-menu h3 {
+    color: #ffffff !important;
+    margin-bottom: 20px !important;
+    font-size: 1.2rem !important;
+    border-bottom: 2px solid #8b5cf6 !important; /* Purple accent line */
+    padding-bottom: 10px !important;
+    display: inline-block !important;
+}
+
+/* 3. Turn the list into a responsive grid of buttons */
+.sub-menu ul {
+    list-style-type: none !important; /* Remove bullet points */
+    padding: 0 !important;
+    margin: 0 !important;
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+    gap: 15px !important;
+}
+
+/* 4. Style the individual buttons */
+.sub-menu li a {
+    display: block !important;
+    text-decoration: none !important;
+    color: #e4e4e7 !important;
+    padding: 15px 20px !important;
+    background-color: #0a0a0f !important;
+    border-radius: 8px !important;
+    border-left: 4px solid #8b5cf6 !important; /* Purple left border */
+    transition: all 0.2s ease !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+}
+
+/* 5. The cool hover effect */
+.sub-menu li a:hover {
+    background-color: #8b5cf6 !important; /* Turns purple on hover */
+    color: #ffffff !important;
+    transform: translateX(5px) !important; /* Slides slightly to the right */
+    border-left-color: #d946ef !important; /* Border turns pink */
+}
+/* --- NUCLEAR DARK MODE OVERRIDE (Fixes Section 1 & other white pages) --- */
+
+/* 1. Force the entire page background to be dark */
+body {
+    background-color: #050508 !important;
+    background-image: radial-gradient(circle at 50% 0%, #1a103c 0%, #050508 60%) !important;
+    color: #e4e4e7 !important;
+}
+
+/* 2. Force all content blocks (Nouns, Topics, Lessons) to be dark cards */
+.noun-block, .topic-block, .lesson-block, .sub-menu {
+    background-color: #121217 !important;
+    border-color: #27272a !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5) !important;
+}
+
+/* 3. Force all headings inside those blocks to be bright white */
+.noun-block h2, .noun-block h3, 
+.topic-block h2, .topic-block h3, 
+.lesson-block h2, .lesson-block h3, 
+.sub-menu h3 {
+    color: #ffffff !important;
+    border-bottom-color: #27272a !important;
+}
+
+/* 4. Force all paragraphs and lists to be readable light gray */
+.noun-block p, .noun-block li, 
+.topic-block p, .topic-block li, 
+.lesson-block p, .lesson-block li {
+    color: #e4e4e7 !important;
+}
+
+/* 5. Fix the special boxes (Examples, Usage, Alerts) */
+.example-box, .usage-box, .marker-box, .context-box, .exercise-box {
+    background-color: #1a1a24 !important;
+    border-color: #27272a !important;
+    color: #e4e4e7 !important;
+}
+
+/* 6. Fix the Sub-Menu Grid Buttons */
+.sub-menu ul {
+    list-style: none !important;
+}
+.sub-menu li a {
+    background-color: #0a0a0f !important;
+    color: #e4e4e7 !important;
+    border-left: 4px solid #8b5cf6 !important;
+    border-radius: 8px !important;
+    padding: 15px !important;
+    display: block !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease !important;
+}
+.sub-menu li a:hover {
+    background-color: #8b5cf6 !important;
+    color: #ffffff !important;
+    transform: translateX(5px) !important;
+}
+
+/* 7. Fix Tables just in case */
+table, .master-table, .order-table {
+    background-color: #0a0a0f !important;
+}
+th, td {
+    background-color: transparent !important;
+    color: #e4e4e7 !important;
+    border-color: #27272a !important;
+}
